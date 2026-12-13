@@ -7,6 +7,6 @@ import vectorwing.farmersdelight.common.item.ConsumableItem;
 
 public class GrilledCheeseSandwichItem extends ConsumableItem {
 	public GrilledCheeseSandwichItem() {
-		super(new Item.Properties().food((new FoodProperties.Builder()).nutrition(7).build()));
+		super(new Item.Properties().food((new FoodProperties.Builder()).nutrition(5).saturationMod(0.7f).build()));
 	}
 }

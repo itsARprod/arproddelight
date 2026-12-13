@@ -134,4 +134,5 @@ public class ArproddelightModItems {
     public static final RegistryObject<Item> ICED_GINGERBREAD_COOKIES = REGISTRY.register("iced_gingerbread_cookies", GlazedGingerbreadCookiesItem::new);
     public static final RegistryObject<Item> GINGERBREAD_MAN = REGISTRY.register("gingerbread_man", GlazedGingerbreadCookiesItem::new);
     public static final RegistryObject<Item> CHOCOLATE_DONUT = REGISTRY.register("chocolate_donut", GlazedDonutItem::new);
+//    public static final RegistryObject<Item> CEREAL_BOWL = REGISTRY.register("cereal_bowl", CerealBowlItem::new);
 }

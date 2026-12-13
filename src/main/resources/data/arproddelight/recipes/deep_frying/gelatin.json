@@ -4,7 +4,7 @@
   "heatRequirement": "heated",
   "ingredients": [
     {
-      "item": "minecraft:porkchop"
+      "tag": "arproddelight:gelatin_ingredients"
     }
   ],
   "fuel": {
@@ -13,7 +13,7 @@
   },
   "results": [
     {
-      "item": "minecraft:cooked_porkchop"
+      "item": "minecraft:rotten_flesh"
     },
     {
       "item": "arproddelight:gelatin",

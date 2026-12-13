@@ -8,6 +8,6 @@ import vectorwing.farmersdelight.common.item.ConsumableItem;
 
 public class GingerbreadCookiesItem extends ConsumableItem {
 	public GingerbreadCookiesItem() {
-		super(new Properties().food((new FoodProperties.Builder()).nutrition(5).saturationMod(0.3f).effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 300, 0), 1.0f).build()));
+		super(new Properties().food((new FoodProperties.Builder()).nutrition(3).saturationMod(0.3f).effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 300, 0), 1.0f).build()));
 	}
 }

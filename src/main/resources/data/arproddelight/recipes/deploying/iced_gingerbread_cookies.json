@@ -1,13 +1,14 @@
 {
-  "type": "create:filling",
+  "type": "create:deploying",
   "ingredients": [
     {
       "item": "arproddelight:gingerbread_cookies"
     },
-    {
-      "fluid": "minecraft:milk",
-      "amount": 50
-    }
+    [
+      {
+        "item": "minecraft:sugar"
+      }
+    ]
   ],
   "results": [
     {

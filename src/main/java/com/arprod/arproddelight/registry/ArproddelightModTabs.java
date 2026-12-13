@@ -128,6 +128,7 @@ public class ArproddelightModTabs {
                                     DONUT.get(),
                                     CHOCOLATE_DONUT.get(),
                                     PANCAKE.get(),
+//                                    CEREAL_BOWL.get(),
                                     GINGERBREAD_COOKIES.get(),
                                     CHOCOLATE_GINGERBREAD_COOKIES.get(),
                                     ICED_GINGERBREAD_COOKIES.get(),
